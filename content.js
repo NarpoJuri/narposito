@@ -1,4 +1,4 @@
-/* CONTENUTI DEL SITO - generato con editor.html il 22/11/2026, 13:09:20.
+/* CONTENUTI DEL SITO - generato con editor.html il 29/11/2026, 18:11:04.
    Si modifica dall'editor ('+(location.host||'sito')+'/editor.html) oppure a mano. */
 window.NJC = {
   "canale": {
@@ -49,15 +49,26 @@ window.NJC = {
     }
   ],
   "prossimaLive": {
-    "quando": "Venerdì 27 alle 21.00",
-    "gioco": "Your Choice "
+    "quando": "Lunedì alle 21.00",
+    "gioco": "Mascotte Momento"
   },
   "novita": [
-    "Star Wars N64 alle 21.00"
+    "Mascotte con Verosauroo alle 21.00"
   ],
   "stati": {},
   "repliche": {},
   "weekly": [
+    {
+      "n": 4,
+      "data": "2026-11-29",
+      "sommario": [
+        "- Mascotte con Verosauroo",
+        "- Metroid con Tof",
+        "- Giochi Dimenticabili",
+        "- Live a sorpresa"
+      ],
+      "pdf": true
+    },
     {
       "n": 3,
       "data": "2026-11-22",
