@@ -1,4 +1,4 @@
-/* CONTENUTI DEL SITO - generato con editor.html il 29/11/2026, 18:11:04.
+/* CONTENUTI DEL SITO - generato con editor.html il 08/12/2026, 10:56:20.
    Si modifica dall'editor ('+(location.host||'sito')+'/editor.html) oppure a mano. */
 window.NJC = {
   "canale": {
@@ -49,15 +49,25 @@ window.NJC = {
     }
   ],
   "prossimaLive": {
-    "quando": "Lunedì alle 21.00",
-    "gioco": "Mascotte Momento"
+    "quando": "Mercoledi alle 21.30",
+    "gioco": "FF7 da Vittyrei"
   },
   "novita": [
-    "Mascotte con Verosauroo alle 21.00"
+    "FF7 con Vittyrei"
   ],
   "stati": {},
   "repliche": {},
   "weekly": [
+    {
+      "n": 5,
+      "data": "2026-12-08",
+      "sommario": [
+        "- FF7 da Vitty",
+        "- Il ritorno di Capri",
+        "- Lost in Japan"
+      ],
+      "pdf": true
+    },
     {
       "n": 4,
       "data": "2026-11-29",
